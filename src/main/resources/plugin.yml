@@ -2,5 +2,9 @@ name: Paradox
 version: 0.2.0
 main: dev.debo.paradox.ParadoxPlugin
 api-version: '1.21'
-description: The Paradox world generation plugin
 author: Debo
+
+commands:
+  paradox:
+    description: Main Paradox plugin command
+    usage: /paradox
